@@ -1,5 +1,7 @@
 # expiry-radar
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
 **Know 30 days before a certificate, domain, token or licence expires** — not when production goes down.
 
 ```bash
@@ -28,3 +30,22 @@ See `expiry.example.yml` and `examples/expiry-radar.yml` (GitHub Actions, daily)
 Built by **Ján Ďuriš**, QA Automation Engineer (Playwright, Python, CI/CD). Part of a small set of open tools for release quality: [release-ready](https://github.com/JankoD84/release-ready) · [gates-doctor](https://github.com/JankoD84/gates-doctor) · [flaky-playwright-lab](https://github.com/JankoD84/flaky-playwright-lab) · [oncall-rota](https://github.com/JankoD84/oncall-rota) · [expiry-radar](https://github.com/JankoD84/expiry-radar) · [dependabot-tamer](https://github.com/JankoD84/dependabot-tamer)
 
 Flaky tests, slow CI or releases nobody trusts? Find me on [Upwork](https://www.upwork.com/freelancers/~0198692795e824559b) or [LinkedIn](https://www.linkedin.com/in/jduris).
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
